@@ -54,7 +54,7 @@ module "amba_alz" {
 
 module "amba_policy" {
   source  = "Azure/avm-ptn-alz/azurerm"
-  version = "0.23.0"
+  version = "0.24.0"
 
   architecture_name               = "custom"
   location                        = var.location
@@ -347,7 +347,7 @@ Version:
 
 Source: Azure/avm-ptn-alz/azurerm
 
-Version: 0.23.0
+Version: 0.24.0
 
 <!-- markdownlint-disable-next-line MD041 -->
 ## Data Collection
