@@ -41,7 +41,7 @@ module "amba_alz" {
 
 module "amba_policy" {
   source  = "Azure/avm-ptn-alz/azurerm"
-  version = "0.23.0"
+  version = "0.24.1"
 
   architecture_name               = "amba"
   location                        = var.location
